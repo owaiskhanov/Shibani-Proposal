@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://drs.stalite.in/sitemap.xml
+Sitemap: https://HOS.stalite.in/sitemap.xml
