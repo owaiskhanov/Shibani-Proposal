@@ -1,11 +1,11 @@
 {
-  "name": "Says Skinn | Dermatology, Trichology & Aesthetics • Dr. Shibani Bhatia",
-  "short_name": "Says Skinn",
-  "description": "Science-led clinical dermatology, trichology & aesthetic medicine by Dr. Shibani Bhatia in Khar West, Mumbai.",
+  "name": "House of Stars × Stalite Media | Performance Marketing Proposal",
+  "short_name": "HOS × Stalite",
+  "description": "Performance marketing proposal by Stalite Media for House of Stars: reinstate a suspended ads account and run ban-safe, high-intent lead campaigns.",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#FCF9F6",
-  "theme_color": "#1D2432",
+  "background_color": "#FBF7F0",
+  "theme_color": "#15182A",
   "icons": [
     {
       "src": "./assets/favicon.svg",
