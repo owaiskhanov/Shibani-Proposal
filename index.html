@@ -16,8 +16,14 @@
   <meta property="og:url" content="https://HOS.stalite.in/" />
   <meta property="og:title" content="Performance Marketing Proposal | House of Stars × Stalite Media" />
   <meta property="og:description" content="Performance marketing proposal for House of Stars from Stalite Media. Monthly service fee: ₹15,000." />
+  <meta property="og:image" content="https://hos.stalite.in/assets/hos-social-share.png" />
+  <meta property="og:image:width" content="1568" />
+  <meta property="og:image:height" content="832" />
+  <meta property="og:image:alt" content="House of Stars performance marketing proposal by Stalite Media, ₹15,000 per month" />
 
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://hos.stalite.in/assets/hos-social-share.png" />
+  <meta name="twitter:image:alt" content="House of Stars performance marketing proposal by Stalite Media, ₹15,000 per month" />
 
   <link rel="icon" href="./favicon.ico" />
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
@@ -84,9 +90,9 @@
     .wrap {
       position: relative;
       z-index: 1;
-      max-width: 1040px;
+      width: 90%;
+      max-width: 1600px;
       margin: 0 auto;
-      padding: 0 22px;
     }
 
     /* ---------- Top bar ---------- */
@@ -175,7 +181,7 @@
     }
     .card {
       width: 100%;
-      max-width: 720px;
+      max-width: 920px;
       background: var(--panel);
       border: 1px solid var(--line);
       border-radius: var(--radius);
@@ -355,10 +361,28 @@
     }
     .micro b { color: var(--ink); }
 
+    @media (max-width: 760px) {
+      .wrap { width: 92%; }
+      .hero { padding-top: 42px; }
+      .card { max-width: 100%; }
+    }
+
     @media (max-width: 560px) {
-      .card-head, .card-body { padding-left: 20px; padding-right: 20px; }
+      .wrap { width: 94%; }
+      .topbar { padding-top: 17px; }
+      .brand { font-size: 12px; letter-spacing: 0.12em; }
+      .card-head, .card-body { padding-left: 18px; padding-right: 18px; }
+      .terms { padding: 17px; }
       .terms .row { grid-template-columns: 1fr; gap: 2px; }
       .topbar .for { display: none; }
+      .hero .sub { font-size: 15px; }
+      .hero .lede { font-size: 14px; }
+    }
+
+    @media (max-width: 360px) {
+      .price-row { gap: 6px; }
+      .price { font-size: 38px; }
+      ul.includes li { gap: 8px; }
     }
 
     @media print {
